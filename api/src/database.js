@@ -1,5 +1,5 @@
 const mongoose = require('mongoose');
-const URI = process.env.MONGODB_URI; // Certifique-se de que o URI esteja correto
+const URI = process.env.MONGODB_URI;
 
 mongoose.set('debug', true);
 

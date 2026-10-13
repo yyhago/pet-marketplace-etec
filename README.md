@@ -1,17 +1,17 @@
-# 🐾 Mundo Pet: Marketplace Revolucionário para Amantes de Animais
+# Mundo Pet: Marketplace Revolucionário para Amantes de Animais
 
-## 📝 Descrição do Projeto
+## Descrição do Projeto
 
 Mundo Pet é uma plataforma inovadora de e-commerce que conecta petshops e amantes de animais, criando um ecossistema onde todos ganham. Desenvolvido como Trabalho de Conclusão de Curso (TCC) na ETEC de Hortolândia, o projeto visa simplificar a compra de produtos para pets com uma experiência intuitiva e moderna.
 
-## ✨ Diferenciais Únicos
+## Diferenciais Únicos
 
-- 💰 Modelo de negócio compartilhado: 10% de cada venda retorna para a plataforma
-- 🌐 Múltiplos petshops em uma única plataforma
-- 🔒 Pagamentos seguros via PayPal
-- 📱 Interface moderna e responsiva
+- Modelo de negócio compartilhado: 10% de cada venda retorna para a plataforma
+- Múltiplos petshops em uma única plataforma
+- Pagamentos seguros via PayPal
+- Interface moderna e responsiva
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 ### Front-End
 - React
@@ -30,14 +30,14 @@ Mundo Pet é uma plataforma inovadora de e-commerce que conecta petshops e amant
 - Vercel (Hospedagem)
 - PayPal (Pagamentos)
 
-## 📦 Funcionalidades Principais
+## Funcionalidades Principais
 
-- 👤 Create Recipient e Transactions (Back And)
-- 🛒 Catálogo de Produtos de Múltiplos Petshops
-- 💳 Processamento de Pagamentos
-- 📊 Visualização otimizada e unica para Petshops e Usuários
+- Create Recipient e Transactions (Back And)
+- Catálogo de Produtos de Múltiplos Petshops
+- Processamento de Pagamentos
+- Visualização otimizada e unica para Petshops e Usuários
 
-## 🖼️ Screenshots
+## Screenshots
 
 ![Splash](/pictureScreen/Splash.png)
 ![Home](/pictureScreen/Home.png)
@@ -48,7 +48,7 @@ Mundo Pet é uma plataforma inovadora de e-commerce que conecta petshops e amant
 ![FinishedBuy](/pictureScreen/FinishedBuy.png)
 
 
-## 🛠️ Instalação e Configuração
+## Instalação e Configuração
 
 ### Pré-requisitos
 - Node.js (v14 ou superior)
@@ -74,13 +74,13 @@ Mundo Pet é uma plataforma inovadora de e-commerce que conecta petshops e amant
    npm start
    ```
 
-## 🌐 Deploy
+## Deploy
 
 - Front-End: Vercel
 - Back-End: Vercel ou AWS
 - Banco de Dados: MongoDB Atlas
 
-## 🤝 Como Contribuir
+## Como Contribuir
 
 1. Faça um Fork do projeto
 2. Crie uma Branch para sua Feature (`git checkout -b feature/NovaFeature`)
@@ -88,21 +88,21 @@ Mundo Pet é uma plataforma inovadora de e-commerce que conecta petshops e amant
 4. Push para a Branch (`git push origin feature/NovaFeature`)
 5. Abra um Pull Request
 
-## 📜 Licença
+## Licença
 
 Distribuído sob a Licença MIT. Veja `LICENSE` para mais informações.
 
-## 🏆 Sobre o Desenvolvedor
+## Sobre o Desenvolvedor
 
 Estudante do Centro Paula Souza - ETEC de Hortolândia, apaixonado por tecnologia e inovação no universo pet-tech.
 
-## 🔗 Links Úteis
+## Links Úteis
 
 - [Portfólio do Desenvolvedor](https://www.linkedin.com/in/yhagofelipe/)
 - [Repositório do Projeto no GitHub](https://github.com/yyhago)
 - [Apresentação do TCC](https://tcc-mundo-pet-web.vercel.app/)
 
-## 📞 Contato
+## Contato
 
 [yhago.felipe.teles@gmail.com]
 [yhagofelipe]
@@ -110,4 +110,4 @@ Estudante do Centro Paula Souza - ETEC de Hortolândia, apaixonado por tecnologi
 
 ---
 
-**Feito com ❤️ e 🐾 por Yhago Felipe | Dev Full Stack**
+**Por por Yhago Felipe | Dev Full Stack**

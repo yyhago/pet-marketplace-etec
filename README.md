@@ -1,4 +1,4 @@
-# Mundo Pet: Marketplace Revolucionário para Amantes de Animais
+# Mundo Pet: Marketplace para Amantes de Animais
 
 ## Descrição do Projeto
 
@@ -98,7 +98,7 @@ Estudante do Centro Paula Souza - ETEC de Hortolândia, apaixonado por tecnologi
 
 ## Links Úteis
 
-- [Portfólio do Desenvolvedor](https://www.linkedin.com/in/yhagofelipe/)
+- [Portfólio do Desenvolvedor](https://portfoliodev-yhagofelipe.vercel.app/)
 - [Repositório do Projeto no GitHub](https://github.com/yyhago)
 - [Apresentação do TCC](https://tcc-mundo-pet-web.vercel.app/)
 
@@ -110,4 +110,4 @@ Estudante do Centro Paula Souza - ETEC de Hortolândia, apaixonado por tecnologi
 
 ---
 
-**Por por Yhago Felipe | Dev Full Stack**
+**Feito por Yhago Felipe | Dev Full Stack**

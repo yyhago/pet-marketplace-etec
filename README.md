@@ -101,12 +101,12 @@ Distribuído sob a Licença MIT. Veja `LICENSE` para mais informações.
 
 ## Sobre o Desenvolvedor
 
-Estudante do Centro Paula Souza - ETEC de Hortolândia, apaixonado por tecnologia e inovação no universo pet-tech.
+Fiz o MundoPet em 2024 como TCC do técnico em Desenvolvimento de Sistemas na ETEC Hortolândia (Centro Paula Souza). Hoje sou Desenvolvedor Full Stack com foco em back-end, trabalhando com TypeScript, Node.js, NestJS, Next.js e PostgreSQL.
 
 ## Links Úteis
 
 - [Portfólio do Desenvolvedor](https://portfoliodev-yhagofelipe.vercel.app/)
-- [Repositório do Projeto no GitHub](https://github.com/yyhago)
+- [Repositório do Projeto no GitHub](https://github.com/yyhago/pet-marketplace-etec)
 - [Apresentação do TCC](https://tcc-mundo-pet-web.vercel.app/)
 
 ## Contato

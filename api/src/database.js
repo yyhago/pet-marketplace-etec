@@ -1,12 +1,9 @@
 // Importando o pacote mongoose para facilitar a interação com o MongoDB
 const mongoose = require('mongoose');
 
-// Definindo a string de conexão com o MongoDB, contendo a URL de conexão do MongoDB Atlas.
-// A URI inclui as credenciais, o nome do banco de dados e outras configurações de conexão.
+// String de conexão do MongoDB Atlas, lida da variável de ambiente MONGODB_URI (arquivo .env).
+// Ela contém as credenciais, então nunca fica no código nem aparece no log.
 const URI = process.env.MONGODB_URI;
-
-// Exibindo a URI de conexão no console
-console.log('URI:', URI);
 
 // Ativando o modo de depuração do Mongoose, para exibir no console todas as queries que são executadas no banco.
 mongoose.set('debug', true);

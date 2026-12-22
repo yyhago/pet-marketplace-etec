@@ -4,6 +4,13 @@ import types from './types';
 import api from '../../../services/api';
 import Swal from 'sweetalert2';
 
+// A API e o banco deste TCC foram desativados; a versão publicada mostra só a interface.
+const API_DESATIVADA = {
+  icon: 'info',
+  title: 'Somente demonstração da interface',
+  text: 'A API e o banco de dados do MundoPet foram desativados com o tempo, porque precisei usar esses recursos em projetos profissionais. Por isso, petshops, produtos e pagamentos não carregam mais nesta versão.'
+};
+
 // Função para buscar petshops
 export function* requestPetshops() {
   try {
@@ -12,11 +19,7 @@ export function* requestPetshops() {
     yield put(setPetshops(petshops));
   } catch (error) {
     console.error('Erro ao buscar petshops:', error);
-    Swal.fire({
-      icon: 'error',
-      title: 'Erro',
-      text: 'Falha ao buscar petshops. Tente novamente.'
-    });
+    Swal.fire(API_DESATIVADA);
   }
 }
 
@@ -28,11 +31,7 @@ export function* requestPetshop({ id }) {
     yield put(setPetshop(petshop));
   } catch (error) {
     console.error('Erro ao buscar petshop:', error);
-    Swal.fire({
-      icon: 'error',
-      title: 'Erro',
-      text: 'Falha ao buscar o petshop. Tente novamente.'
-    });
+    Swal.fire(API_DESATIVADA);
   }
 }
 

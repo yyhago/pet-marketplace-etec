@@ -1,10 +1,10 @@
-# Mundo Pet: Marketplace para Amantes de Animais
+# MundoPet: Marketplace para Amantes de Animais
 
 > **Status:** este é o meu TCC de 2024. A interface continua no ar em [tcc-mundo-pet-web.vercel.app](https://tcc-mundo-pet-web.vercel.app/), mas a API e o banco de dados foram desativados com o tempo, porque precisei usar esses recursos em projetos profissionais. Por isso, petshops, produtos e pagamentos não carregam mais na versão publicada. O código completo continua aqui.
 
 ## Descrição do Projeto
 
-Mundo Pet é uma plataforma inovadora de e-commerce que conecta petshops e amantes de animais, criando um ecossistema onde todos ganham. Desenvolvido como Trabalho de Conclusão de Curso (TCC) na ETEC de Hortolândia, o projeto visa simplificar a compra de produtos para pets com uma experiência intuitiva e moderna.
+MundoPet é uma plataforma inovadora de e-commerce que conecta petshops e amantes de animais, criando um ecossistema onde todos ganham. Desenvolvido como Trabalho de Conclusão de Curso (TCC) na ETEC de Hortolândia, o projeto visa simplificar a compra de produtos para pets com uma experiência intuitiva e moderna.
 
 ## Diferenciais Únicos
 
@@ -19,7 +19,7 @@ Mundo Pet é uma plataforma inovadora de e-commerce que conecta petshops e amant
 - React
 - Redux (Gerenciamento de Estado)
 - Formik (Formulários)
-- Bootstrap/Tailwind CSS
+- Bootstrap
 
 ### Back-End
 - Node.js
@@ -34,10 +34,10 @@ Mundo Pet é uma plataforma inovadora de e-commerce que conecta petshops e amant
 
 ## Funcionalidades Principais
 
-- Create Recipient e Transactions (Back And)
+- Cadastro de recebedores e transações no back-end
 - Catálogo de Produtos de Múltiplos Petshops
 - Processamento de Pagamentos
-- Visualização otimizada e unica para Petshops e Usuários
+- Visualização otimizada e única para Petshops e Usuários
 
 ## Screenshots
 
@@ -74,7 +74,9 @@ Mundo Pet é uma plataforma inovadora de e-commerce que conecta petshops e amant
    npm start
    ```
 
-4. Em outro terminal, inicie o front-end
+4. O front-end aponta para a API publicada, que foi desativada. Para usar a sua API local, troque o `baseURL` em `web/src/services/api.js` para `http://localhost:8000`
+
+5. Em outro terminal, inicie o front-end
    ```bash
    cd web
    npm install
@@ -107,12 +109,12 @@ Fiz o MundoPet em 2024 como TCC do técnico em Desenvolvimento de Sistemas na ET
 
 - [Portfólio do Desenvolvedor](https://portfoliodev-yhagofelipe.vercel.app/)
 - [Repositório do Projeto no GitHub](https://github.com/yyhago/pet-marketplace-etec)
-- [Apresentação do TCC](https://tcc-mundo-pet-web.vercel.app/)
+- [Interface do TCC no ar](https://tcc-mundo-pet-web.vercel.app/)
 
 ## Contato
 
-[yhago.felipe.teles@gmail.com]
-[yhagofelipe]
+- E-mail: [yhago.felipe.teles@gmail.com](mailto:yhago.felipe.teles@gmail.com)
+- LinkedIn: [yhagofelipe](https://www.linkedin.com/in/yhagofelipe)
 
 
 ---

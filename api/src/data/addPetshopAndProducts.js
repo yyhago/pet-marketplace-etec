@@ -23,7 +23,7 @@ const addPetshopAndProducts = async () => {
 
                 // Verificando se ocorreu algum erro ao criar o recipient no PayPal
                 if (recipient.error) {
-                    console.error(`❌ Erro ao criar recipient para ${petshop.nome}:`, recipient.message);
+                    console.error(`Erro ao criar recipient para ${petshop.nome}:`, recipient.message);
                     continue; // Se ocorrer erro, pula para o próximo petshop na lista
                 }
 
@@ -41,16 +41,16 @@ const addPetshopAndProducts = async () => {
 
                 // Inserindo os produtos no banco de dados
                 await Product.insertMany(productsWithPetshopId);
-                console.log(`✅ Petshop ${petshop.nome} e seus produtos foram cadastrados com sucesso`);
+                console.log(`Petshop ${petshop.nome} e seus produtos foram cadastrados com sucesso`);
 
             } catch (petshopError) {
                 // Caso ocorra algum erro no processamento de um petshop, exibe a mensagem de erro
-                console.error(`❌ Erro ao processar petshop ${petshop.nome}:`, petshopError);
+                console.error(`Erro ao processar petshop ${petshop.nome}:`, petshopError);
             }
         }
     } catch (error) {
         // Captura de erro geral, caso ocorra algum problema fora do loop dos petshops
-        console.error('❌ Erro geral:', error);
+        console.error('Erro geral:', error);
     }
 };
 

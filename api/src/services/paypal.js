@@ -20,10 +20,10 @@ const getAccessToken = async () => {
       },
       data: "grant_type=client_credentials",
     });
-    console.log("✅ Token obtido com sucesso");
+    console.log("Token obtido com sucesso");
     return response.data.access_token;
   } catch (error) {
-    console.error("❌ Erro ao obter token:", error.response?.data || error.message);
+    console.error("Erro ao obter token:", error.response?.data || error.message);
     throw new Error("Falha ao obter token de acesso do PayPal");
   }
 };
@@ -61,7 +61,7 @@ const createRecipient = async (receiverEmail, businessName) => {
       },
     });
 
-    console.log("✅ Recipient criado com sucesso");
+    console.log("Recipient criado com sucesso");
     return {
       error: false,
       data: {
@@ -70,7 +70,7 @@ const createRecipient = async (receiverEmail, businessName) => {
       },
     };
   } catch (error) {
-    console.error("❌ Erro ao criar recipient:", error.response?.data || error.message);
+    console.error("Erro ao criar recipient:", error.response?.data || error.message);
     return {
       error: true,
       message: error.response?.data?.message || error.message,
@@ -141,7 +141,7 @@ const createSplitTransaction = async (payments) => {
       },
     });
 
-    console.log("✅ Transação split realizada com sucesso");
+    console.log("Transação split realizada com sucesso");
     return {
       error: false,
       data: {
@@ -151,7 +151,7 @@ const createSplitTransaction = async (payments) => {
       },
     };
   } catch (error) {
-    console.error("❌ Erro ao realizar transação split:", error.response?.data || error.message);
+    console.error("Erro ao realizar transação split:", error.response?.data || error.message);
     return {
       error: true,
       message: error.response?.data?.message || error.message,
